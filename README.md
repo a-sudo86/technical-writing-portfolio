@@ -1,0 +1,1 @@
+Security Compliance Officer with experience developing policies, procedures, training resources, compliance documentation, and operational processes. This portfolio demonstrates my work in technical communication, documentation design, knowledge management, and security awareness.
